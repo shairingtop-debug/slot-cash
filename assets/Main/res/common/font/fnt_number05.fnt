@@ -1,0 +1,14 @@
+info size=39 unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0 common lineHeight=39 base=23 scaleW=324 scaleH=44 pages=1 packed=0 page id=0 file="fnt_number05.png" chars count=13
+char id=48 x=2 y=2 width=25 height=39 xoffset=0 yoffset=0 xadvance=25 
+char id=49 x=29 y=2 width=19 height=39 xoffset=0 yoffset=0 xadvance=19 
+char id=50 x=50 y=2 width=24 height=39 xoffset=0 yoffset=0 xadvance=24 
+char id=51 x=76 y=2 width=25 height=39 xoffset=0 yoffset=0 xadvance=25 
+char id=52 x=103 y=2 width=26 height=39 xoffset=0 yoffset=0 xadvance=26 
+char id=53 x=131 y=2 width=26 height=39 xoffset=0 yoffset=0 xadvance=26 
+char id=54 x=159 y=2 width=26 height=39 xoffset=0 yoffset=0 xadvance=26 
+char id=55 x=187 y=2 width=21 height=39 xoffset=0 yoffset=0 xadvance=21 
+char id=56 x=210 y=2 width=26 height=39 xoffset=0 yoffset=0 xadvance=26 
+char id=57 x=238 y=2 width=26 height=39 xoffset=0 yoffset=0 xadvance=26 
+char id=44 x=266 y=2 width=11 height=15 xoffset=0 yoffset=25 xadvance=11 
+char id=43 x=279 y=2 width=26 height=25 xoffset=0 yoffset=6 xadvance=26 
+char id=46 x=307 y=2 width=12 height=11 xoffset=0 yoffset=28 xadvance=12 

@@ -1,0 +1,143 @@
+//叠加高亮材质的UV效果
+
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: sprite-vs:vert
+      frag: sprite-fs:frag
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      rasterizerState:
+        cullMode: none
+      properties:
+        alphaThreshold: { value: 0.5 }
+        uvMoveTexture: {value : black}
+        percent: {value: 0.0}
+        repeat : {value : 2}
+        addColorRatio : {value : 0.8}
+        uvy : {value : -1.0}
+}%
+
+CCProgram sprite-vs %{
+  precision highp float;
+  #include <cc-global>
+  #if USE_LOCAL
+    #include <cc-local>
+  #endif
+  #if SAMPLE_FROM_RT
+    #include <common>
+  #endif
+
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+
+  out vec4 color;
+  out vec2 uv0;
+
+  vec4 vert () {
+    vec4 pos = vec4(a_position, 1);
+
+    #if USE_LOCAL
+      pos = cc_matWorld * pos;
+    #endif
+
+    #if USE_PIXEL_ALIGNMENT
+      pos = cc_matView * pos;
+      pos.xyz = floor(pos.xyz);
+      pos = cc_matProj * pos;
+    #else
+      pos = cc_matViewProj * pos;
+    #endif
+
+    uv0 = a_texCoord;
+    #if SAMPLE_FROM_RT
+      CC_HANDLE_RT_SAMPLE_FLIP(uv0);
+    #endif
+    color = a_color;
+
+    return pos;
+  }
+}%
+
+CCProgram sprite-fs %{
+  precision highp float;
+  #include <embedded-alpha>
+  #include <alpha-test>
+
+
+  in vec4 color;
+
+  #if USE_TEXTURE
+    in vec2 uv0;
+    #pragma builtin(local)
+    layout(set = 2, binding = 11) uniform sampler2D cc_spriteTexture;
+  #endif
+  
+  uniform sampler2D uvMoveTexture;
+
+  uniform percentdata {
+      float percent;
+      float repeat;
+      float addColorRatio;
+      float uvy;
+  };
+  
+
+  vec4 frag () {
+    vec4 o = vec4(1, 1, 1, 1);
+
+    #if USE_TEXTURE
+      o *= CCSampleWithAlphaSeparated(cc_spriteTexture, uv0);
+      #if IS_GRAY
+        float gray  = 0.2126 * o.r + 0.7152 * o.g + 0.0722 * o.b;
+        o.r = o.g = o.b = gray;
+      #endif
+    #endif
+
+    o *= color;
+
+    if(percent > 0.0) { //用于关闭效果 置为-1
+      vec2 lightuv = uv0.xy;
+
+      #if UV_SET
+        lightuv.y = uvy;
+      #endif
+
+      #if UV_MUTLI
+        lightuv.y = clamp(lightuv.y * uvy,0.0,1.0);
+      #endif
+      
+
+      float cur_add = float(repeat) * percent; //叠加uv的中心
+
+      float local = uv0.x * float(repeat); //当前片元在整个路径的位置
+
+      float dis = local - cur_add;
+
+      lightuv.x = clamp(dis, -0.5 ,0.5);
+
+      if(lightuv.x == -0.5) { //左边边缘
+        lightuv.x = 0.0;
+      } else if(lightuv.x == 0.5){ //右边边缘
+        lightuv.x = 1.0;
+      } else {
+        lightuv.x += 0.5;
+      }
+
+      vec4 addTextureColor = texture(uvMoveTexture, lightuv);
+
+      o.rgb += addTextureColor.rgb * addTextureColor.a * addColorRatio;
+    }
+
+    ALPHA_TEST(o);
+    return o;
+  }
+}%

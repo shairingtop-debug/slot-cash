@@ -1,0 +1,15 @@
+{
+  "ver": "1.1.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "e85fe73c-6eae-46df-b6aa-9dc677bf8bab",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "compressionType": {},
+    "isRemoteBundle": {
+      "android": true
+    },
+    "isBundle": true
+  }
+}

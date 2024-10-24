@@ -1,0 +1,13 @@
+{
+  "creator": {
+    "version": "3.4.2"
+  },
+  "dependencies": {
+    "async": "^3.2.2",
+    "crypto-js": "^4.1.1"
+  },
+  "name": "DDX_Slots",
+  "type": "3d",
+  "uuid": "802a441f-51ba-4770-86fe-0a0a616531cb",
+  "version": "3.4.2"
+}

@@ -1,0 +1,934 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "jackpot_fire",
+    "_objFlags": 0,
+    "_native": "",
+    "sample": 60,
+    "speed": 1,
+    "wrapMode": 1,
+    "enableTrsBlending": false,
+    "_duration": 2.716666666666667,
+    "_hash": 500763545,
+    "_tracks": [
+      {
+        "__id__": 1
+      },
+      {
+        "__id__": 7
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      }
+    },
+    "_channel": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      {
+        "__id__": 4
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.HierarchyPath",
+    "path": "fireEffectUp"
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 6
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.03333333333333333,
+      0.06666666666666667,
+      0.1,
+      0.13333333333333333,
+      0.16666666666666666,
+      0.2,
+      0.23333333333333334,
+      0.26666666666666666,
+      0.3,
+      0.3333333333333333,
+      0.36666666666666664,
+      0.4,
+      0.43333333333333335,
+      0.4666666666666667,
+      0.5,
+      0.5333333333333333,
+      0.5666666666666667,
+      0.6,
+      0.6333333333333333,
+      0.6666666666666666,
+      0.7,
+      0.7333333333333333,
+      0.7666666666666667,
+      0.8,
+      0.8333333333333334,
+      0.8666666666666667,
+      0.9,
+      0.9333333333333333,
+      0.9666666666666667,
+      1,
+      1.0333333333333334,
+      1.0666666666666667,
+      1.1,
+      1.1333333333333333,
+      1.1666666666666667,
+      1.2,
+      1.2333333333333334,
+      1.2666666666666666,
+      1.3,
+      1.3333333333333333,
+      1.3666666666666667,
+      1.4,
+      1.4333333333333333,
+      1.4666666666666666,
+      1.5,
+      1.5333333333333334,
+      1.5666666666666667,
+      1.6,
+      1.6333333333333333,
+      1.6666666666666667,
+      1.7,
+      1.7333333333333334,
+      1.7666666666666666,
+      1.8,
+      1.8333333333333333,
+      1.8666666666666667,
+      1.9,
+      1.9333333333333333,
+      1.9666666666666666,
+      2,
+      2.033333333333333,
+      2.066666666666667,
+      2.1,
+      2.1333333333333333,
+      2.1666666666666665,
+      2.2,
+      2.2333333333333334,
+      2.2666666666666666,
+      2.3,
+      2.3333333333333335,
+      2.3666666666666667,
+      2.4,
+      2.433333333333333,
+      2.466666666666667,
+      2.5,
+      2.533333333333333,
+      2.566666666666667,
+      2.6,
+      2.6333333333333333,
+      2.6666666666666665,
+      2.7
+    ],
+    "_values": [
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@81a30",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@8a394",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@34b48",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@643da",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@03faf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@9b7c6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ca69e",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@23d28",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3e05a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@25d50",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2c757",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@060f7",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@54e5b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@5ed64",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@56640",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@da72c",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@58ed5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@f0a1f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@97ad5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@03675",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@44443",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@c6906",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2103f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@89236",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@30eaa",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@bcad9",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@5e1c4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@cd396",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ef94f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@52d51",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@38db9",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@88de4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@aad5f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@55f1d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@85ca0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a5f70",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d40bf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@71c0b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@44e59",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@92ef7",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@15f89",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@76d14",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6b309",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@dc364",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@81cfc",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@588ac",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@841fe",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a206b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2bd23",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d619a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2c475",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d8ae5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@288cb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@bdb21",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ad40b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@1f35a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@480eb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6f513",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@be71f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@96f12",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@0b5c0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a4649",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@550bb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@efe4a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ae80b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@446ba",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@dd5e0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3016d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@342d1",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@abf8a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@334f6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3e891",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@40619",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6c859",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@50163",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@77f78",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@24922",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@0d7c4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@547a0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@cd3cf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6b327",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@173b0",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 8
+      }
+    },
+    "_channel": {
+      "__id__": 11
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 9
+      },
+      {
+        "__id__": 10
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.HierarchyPath",
+    "path": "fireEffectDown"
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 12
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.03333333333333333,
+      0.06666666666666667,
+      0.1,
+      0.13333333333333333,
+      0.16666666666666666,
+      0.2,
+      0.23333333333333334,
+      0.26666666666666666,
+      0.3,
+      0.3333333333333333,
+      0.36666666666666664,
+      0.4,
+      0.43333333333333335,
+      0.4666666666666667,
+      0.5,
+      0.5333333333333333,
+      0.5666666666666667,
+      0.6,
+      0.6333333333333333,
+      0.6666666666666666,
+      0.7,
+      0.7333333333333333,
+      0.7666666666666667,
+      0.8,
+      0.8333333333333334,
+      0.8666666666666667,
+      0.9,
+      0.9333333333333333,
+      0.9666666666666667,
+      1,
+      1.0333333333333334,
+      1.0666666666666667,
+      1.1,
+      1.1333333333333333,
+      1.1666666666666667,
+      1.2,
+      1.2333333333333334,
+      1.2666666666666666,
+      1.3,
+      1.3333333333333333,
+      1.3666666666666667,
+      1.4,
+      1.4333333333333333,
+      1.4666666666666666,
+      1.5,
+      1.5333333333333334,
+      1.5666666666666667,
+      1.6,
+      1.6333333333333333,
+      1.6666666666666667,
+      1.7,
+      1.7333333333333334,
+      1.7666666666666666,
+      1.8,
+      1.8333333333333333,
+      1.8666666666666667,
+      1.9,
+      1.9333333333333333,
+      1.9666666666666666,
+      2,
+      2.033333333333333,
+      2.066666666666667,
+      2.1,
+      2.1333333333333333,
+      2.1666666666666665,
+      2.2,
+      2.2333333333333334,
+      2.2666666666666666,
+      2.3,
+      2.3333333333333335,
+      2.3666666666666667,
+      2.4,
+      2.433333333333333,
+      2.466666666666667,
+      2.5,
+      2.533333333333333,
+      2.566666666666667,
+      2.6,
+      2.6333333333333333,
+      2.6666666666666665,
+      2.7
+    ],
+    "_values": [
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@81a30",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@8a394",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@34b48",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@643da",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@03faf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@9b7c6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ca69e",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@23d28",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3e05a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@25d50",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2c757",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@060f7",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@54e5b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@5ed64",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@56640",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@da72c",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@58ed5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@f0a1f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@97ad5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@03675",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@44443",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@c6906",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2103f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@89236",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@30eaa",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@bcad9",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@5e1c4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@cd396",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ef94f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@52d51",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@38db9",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@88de4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@aad5f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@55f1d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@85ca0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a5f70",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d40bf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@71c0b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@44e59",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@92ef7",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@15f89",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@76d14",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6b309",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@dc364",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@81cfc",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@588ac",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@841fe",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a206b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2bd23",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d619a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@2c475",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@d8ae5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@288cb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@bdb21",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ad40b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@1f35a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@480eb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6f513",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@be71f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@96f12",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@0b5c0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@a4649",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@550bb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@efe4a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@ae80b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@446ba",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@dd5e0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3016d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@342d1",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@abf8a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@334f6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@3e891",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@40619",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6c859",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@50163",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@77f78",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@24922",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@0d7c4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@547a0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@cd3cf",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@6b327",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "867c4953-59f6-4caf-9da2-9fad9645ccf1@173b0",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  }
+]

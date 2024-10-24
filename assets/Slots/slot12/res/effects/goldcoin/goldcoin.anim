@@ -1,0 +1,104 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "goldcoin",
+    "_objFlags": 0,
+    "_native": "",
+    "sample": 60,
+    "speed": 1,
+    "wrapMode": 2,
+    "enableTrsBlending": false,
+    "_duration": 0.5666666666666667,
+    "_hash": 500763545,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      }
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.06666666666666667,
+      0.13333333333333333,
+      0.21666666666666667,
+      0.2833333333333333,
+      0.35,
+      0.4166666666666667,
+      0.48333333333333334,
+      0.55
+    ],
+    "_values": [
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@7689d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@67f47",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@a1d23",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@1a2b0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@6519c",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@11062",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@39dc1",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@3bc0f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "3083c246-8171-4f40-99cd-6ffb36821a12@c713d",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  }
+]

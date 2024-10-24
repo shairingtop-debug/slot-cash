@@ -1,0 +1,264 @@
+bonus.png
+size: 926,926
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DICE
+  rotate: false
+  xy: 772, 322
+  size: 123, 68
+  orig: 123, 68
+  offset: 0, 0
+  index: -1
+ROYAL1
+  rotate: false
+  xy: 772, 392
+  size: 152, 70
+  orig: 152, 70
+  offset: 0, 0
+  index: -1
+fire
+  rotate: false
+  xy: 618, 167
+  size: 143, 141
+  orig: 143, 141
+  offset: 0, 0
+  index: -1
+fire/img_119_0
+  rotate: false
+  xy: 2, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_1
+  rotate: false
+  xy: 2, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_10
+  rotate: false
+  xy: 2, 156
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_11
+  rotate: false
+  xy: 156, 310
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_12
+  rotate: false
+  xy: 310, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_13
+  rotate: false
+  xy: 464, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_14
+  rotate: false
+  xy: 618, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_15
+  rotate: false
+  xy: 2, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_16
+  rotate: false
+  xy: 156, 156
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_17
+  rotate: false
+  xy: 310, 310
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_18
+  rotate: false
+  xy: 464, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_19
+  rotate: false
+  xy: 618, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_2
+  rotate: false
+  xy: 156, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_20
+  rotate: false
+  xy: 772, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_21
+  rotate: false
+  xy: 156, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_22
+  rotate: false
+  xy: 310, 156
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_23
+  rotate: false
+  xy: 464, 310
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_24
+  rotate: false
+  xy: 618, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_25
+  rotate: false
+  xy: 772, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_26
+  rotate: false
+  xy: 310, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_27
+  rotate: false
+  xy: 464, 156
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_28
+  rotate: false
+  xy: 618, 310
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_29
+  rotate: false
+  xy: 772, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_3
+  rotate: false
+  xy: 2, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_30
+  rotate: false
+  xy: 464, 2
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_4
+  rotate: false
+  xy: 156, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_5
+  rotate: false
+  xy: 310, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_6
+  rotate: false
+  xy: 2, 310
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_7
+  rotate: false
+  xy: 156, 464
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_8
+  rotate: false
+  xy: 310, 618
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+fire/img_119_9
+  rotate: false
+  xy: 464, 772
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+img_slotsHUD_light19
+  rotate: false
+  xy: 618, 63
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+slot119jiesuan_0005_shai
+  rotate: true
+  xy: 722, 87
+  size: 78, 68
+  orig: 78, 68
+  offset: 0, 0
+  index: -1
+slot119jiesuan_0005_shaizi
+  rotate: false
+  xy: 618, 3
+  size: 66, 58
+  orig: 66, 58
+  offset: 0, 0
+  index: -1

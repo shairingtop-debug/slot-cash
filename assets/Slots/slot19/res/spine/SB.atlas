@@ -1,0 +1,20 @@
+
+SB.png
+size: 432,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7
+  rotate: false
+  xy: 2, 59
+  size: 248, 111
+  orig: 248, 111
+  offset: 0, 0
+  index: -1
+slot169_7red
+  rotate: false
+  xy: 252, 2
+  size: 178, 168
+  orig: 178, 168
+  offset: 0, 0
+  index: -1

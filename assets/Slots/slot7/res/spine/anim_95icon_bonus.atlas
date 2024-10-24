@@ -1,0 +1,69 @@
+
+anim_95icon_bonus.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b
+  rotate: false
+  xy: 513, 102
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+bg1
+  rotate: false
+  xy: 242, 97
+  size: 191, 144
+  orig: 191, 144
+  offset: 0, 0
+  index: -1
+bg2
+  rotate: false
+  xy: 242, 1
+  size: 188, 95
+  orig: 188, 95
+  offset: 0, 0
+  index: -1
+bonus
+  rotate: false
+  xy: 434, 191
+  size: 174, 50
+  orig: 174, 50
+  offset: 0, 0
+  index: -1
+img_slotsHUD_light1
+  rotate: false
+  xy: 1, 1
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+n
+  rotate: false
+  xy: 434, 102
+  size: 78, 43
+  orig: 78, 43
+  offset: 0, 0
+  index: -1
+o
+  rotate: false
+  xy: 723, 198
+  size: 42, 43
+  orig: 42, 43
+  offset: 0, 0
+  index: -1
+s
+  rotate: false
+  xy: 434, 146
+  size: 141, 44
+  orig: 141, 44
+  offset: 0, 0
+  index: -1
+u
+  rotate: false
+  xy: 609, 198
+  size: 113, 43
+  orig: 113, 43
+  offset: 0, 0
+  index: -1

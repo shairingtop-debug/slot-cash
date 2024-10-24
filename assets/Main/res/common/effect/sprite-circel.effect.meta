@@ -1,0 +1,22 @@
+{
+  "ver": "1.4.9",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "56c3b1e3-0369-4860-b7b2-c8354e41e0a6",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "ENABLE_LIGHT": [
+          true
+        ],
+        "USE_TEXTURE": [
+          true
+        ]
+      }
+    ]
+  }
+}

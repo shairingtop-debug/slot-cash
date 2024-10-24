@@ -1,0 +1,256 @@
+{
+  "ver": "1.0.6",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a",
+  "files": [
+    ".plist",
+    ".json"
+  ],
+  "subMetas": {
+    "0364b": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@0364b",
+      "displayName": "",
+      "id": "0364b",
+      "name": "img_xulie_bd_cartoon1",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 1,
+        "trimX": 167,
+        "trimY": 627,
+        "width": 44,
+        "height": 44,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03560": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@03560",
+      "displayName": "",
+      "id": "03560",
+      "name": "img_xulie_bd_cartoon2",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -2,
+        "offsetY": 1,
+        "trimX": 1,
+        "trimY": 221,
+        "width": 214,
+        "height": 214,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42e43": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@42e43",
+      "displayName": "",
+      "id": "42e43",
+      "name": "img_xulie_bd_cartoon3",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": -2,
+        "offsetY": 1,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 218,
+        "height": 216,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a28e8": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@a28e8",
+      "displayName": "",
+      "id": "a28e8",
+      "name": "img_xulie_bd_cartoon4",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 9,
+        "offsetY": -3,
+        "trimX": 1,
+        "trimY": 437,
+        "width": 188,
+        "height": 192,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a7c8": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@9a7c8",
+      "displayName": "",
+      "id": "9a7c8",
+      "name": "img_xulie_bd_cartoon5",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -2,
+        "offsetY": 7,
+        "trimX": 1,
+        "trimY": 627,
+        "width": 164,
+        "height": 158,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4996b": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@4996b",
+      "displayName": "",
+      "id": "4996b",
+      "name": "img_xulie_bd_cartoon6",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 2,
+        "offsetY": -3,
+        "trimX": 1,
+        "trimY": 787,
+        "width": 152,
+        "height": 122,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5ddb": {
+      "importer": "sprite-frame",
+      "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a@e5ddb",
+      "displayName": "",
+      "id": "e5ddb",
+      "name": "img_xulie_bd_cartoon7",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 3,
+        "offsetY": 38,
+        "trimX": 167,
+        "trimY": 673,
+        "width": 148,
+        "height": 32,
+        "rawWidth": 250,
+        "rawHeight": 250,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a",
+        "atlasUuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "special_result_bomb.png",
+    "format": 2,
+    "uuid": "f735a2f6-ed9b-4bca-941f-f05c1bf4497a",
+    "textureUuid": "0df5f039-73ec-4492-bb80-34b7a5b8b0a9@6c48a"
+  }
+}

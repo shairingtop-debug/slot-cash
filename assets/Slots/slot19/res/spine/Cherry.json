@@ -1,0 +1,41 @@
+{
+"skeleton": { "hash": "4SKvuG+9Dfn/OQbT39kmh5aTLco", "spine": "2.1.27", "width": 219.12, "height": 190.96, "images": "" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "slot169_7red", "bone": "root", "attachment": "slot169_7red" },
+	{ "name": "7", "bone": "root", "color": "cd98ffff", "attachment": "7", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"7": {
+			"7": { "x": 0.34, "y": -0.66, "scaleX": 0.88, "scaleY": 0.88, "width": 249, "height": 217 }
+		},
+		"slot169_7red": {
+			"slot169_7red": { "width": 178, "height": 168 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"7": {
+				"color": [
+					{
+						"time": 0,
+						"color": "cd98ff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"color": "cd98ffc0",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1, "color": "cd98ff00" }
+				]
+			}
+		}
+	}
+}
+}

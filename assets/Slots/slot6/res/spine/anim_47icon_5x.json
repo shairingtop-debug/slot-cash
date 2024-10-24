@@ -1,0 +1,241 @@
+{
+"skeleton": { "hash": "wXZvwwoRFfpsoN+0PhR3FVxuOEI", "spine": "2.1.27", "width": 220, "height": 278, "images": "./icon/5x/images/" },
+"bones": [
+	{ "name": "root", "x": -0.57, "y": 0.57 },
+	{ "name": "bone", "parent": "root" },
+	{ "name": "bone2", "parent": "root", "x": -1.6, "y": -0.46 }
+],
+"slots": [
+	{ "name": "slot47_angle1", "bone": "bone2", "color": "808080ff", "attachment": "slot47_angle1" },
+	{ "name": "slot47_angle2", "bone": "bone2", "attachment": "slot47_angle1", "blend": "additive" },
+	{ "name": "slot47_bg1", "bone": "bone2", "color": "808080ff", "attachment": "slot47_bg1" },
+	{ "name": "slot47_bg2", "bone": "bone2", "attachment": "slot47_bg1", "blend": "additive" },
+	{ "name": "slot47_ quintuple", "bone": "bone2", "color": "808080ff", "attachment": "slot47_ quintuple" },
+	{ "name": "slot47_ quintuple2", "bone": "bone2", "attachment": "slot47_ quintuple", "blend": "additive" },
+	{ "name": "slot47_5xdiamond", "bone": "bone2", "color": "808080ff", "attachment": "slot47_5xdiamond" },
+	{ "name": "slot47_5xdiamond2", "bone": "bone2", "attachment": "slot47_5xdiamond", "blend": "additive" },
+	{ "name": "slot47qiepian_0007_5x", "bone": "bone" }
+],
+"skins": {
+	"default": {
+		"slot47_ quintuple": {
+			"slot47_ quintuple": { "x": 3.68, "y": 66.57, "width": 145, "height": 58 }
+		},
+		"slot47_ quintuple2": {
+			"slot47_ quintuple": { "x": 3.68, "y": 66.57, "width": 145, "height": 58 }
+		},
+		"slot47_5xdiamond": {
+			"slot47_5xdiamond": { "x": -5.31, "y": -11.92, "width": 209, "height": 143 }
+		},
+		"slot47_5xdiamond2": {
+			"slot47_5xdiamond": { "x": -5.31, "y": -11.92, "width": 209, "height": 143 }
+		},
+		"slot47_angle1": {
+			"slot47_angle1": { "x": 1.68, "y": 0.57, "width": 95, "height": 278 }
+		},
+		"slot47_angle2": {
+			"slot47_angle1": { "x": 1.68, "y": 0.57, "width": 95, "height": 278 }
+		},
+		"slot47_bg1": {
+			"slot47_bg1": { "x": 0.68, "y": 0.57, "width": 219, "height": 220 }
+		},
+		"slot47_bg2": {
+			"slot47_bg1": { "x": 0.68, "y": 0.57, "width": 219, "height": 220 }
+		},
+		"slot47qiepian_0007_5x": {
+			"slot47qiepian_0007_5x": { "color": "ffffff64", "width": 291, "height": 286 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"slot47_ quintuple2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6666,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffffff" }
+				]
+			},
+			"slot47_5xdiamond2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6666,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffffff" }
+				]
+			},
+			"slot47_angle2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.1333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.2666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.4,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.9333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.0666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.4666,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.7333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.8666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffff00" }
+				]
+			},
+			"slot47_bg2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.3333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.6666,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.3333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6666,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

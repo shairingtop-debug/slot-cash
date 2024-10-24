@@ -1,0 +1,76 @@
+
+anim_1163icon_bonus.png
+size: 351,351
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_1
+  rotate: false
+  xy: 208, 173
+  size: 59, 46
+  orig: 59, 46
+  offset: 0, 0
+  index: -1
+bonus_2
+  rotate: true
+  xy: 269, 27
+  size: 192, 54
+  orig: 192, 54
+  offset: 0, 0
+  index: -1
+bonus_3
+  rotate: false
+  xy: 2, 189
+  size: 204, 160
+  orig: 204, 160
+  offset: 0, 0
+  index: -1
+bonus_4
+  rotate: false
+  xy: 2, 46
+  size: 203, 141
+  orig: 203, 141
+  offset: 0, 0
+  index: -1
+bonus_b
+  rotate: false
+  xy: 207, 119
+  size: 48, 52
+  orig: 48, 52
+  offset: 0, 0
+  index: -1
+bonus_n
+  rotate: true
+  xy: 2, 2
+  size: 42, 51
+  orig: 42, 51
+  offset: 0, 0
+  index: -1
+bonus_o
+  rotate: true
+  xy: 55, 2
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+bonus_s
+  rotate: false
+  xy: 207, 66
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+bonus_u
+  rotate: true
+  xy: 207, 20
+  size: 44, 51
+  orig: 44, 51
+  offset: 0, 0
+  index: -1
+img_slot1163_tex15
+  rotate: false
+  xy: 208, 221
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

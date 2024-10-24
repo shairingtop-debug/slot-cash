@@ -1,0 +1,74 @@
+{
+  "ver": "1.0.22",
+  "importer": "image",
+  "imported": true,
+  "uuid": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233@6c48a",
+      "displayName": "screen_bg",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233"
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233@f9941",
+      "displayName": "screen_bg",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -0.5,
+        "offsetY": 0.5,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 390,
+        "height": 90,
+        "rawWidth": 391,
+        "rawHeight": 91,
+        "borderTop": 30,
+        "borderBottom": 30,
+        "borderLeft": 60,
+        "borderRight": 60,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "hasAlpha": true,
+    "type": "sprite-frame",
+    "redirect": "ae637fb3-aeab-4b43-b7a4-5fb3f8306233@f9941"
+  }
+}

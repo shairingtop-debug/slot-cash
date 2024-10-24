@@ -1,0 +1,292 @@
+
+Coffin.png
+size: 1014,1022
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6
+  rotate: true
+  xy: 789, 778
+  size: 242, 194
+  orig: 242, 194
+  offset: 0, 0
+  index: -1
+bi_gai
+  rotate: false
+  xy: 789, 646
+  size: 194, 130
+  orig: 194, 130
+  offset: 0, 0
+  index: -1
+di
+  rotate: false
+  xy: 564, 465
+  size: 189, 137
+  orig: 189, 137
+  offset: 0, 0
+  index: -1
+huaban
+  rotate: false
+  xy: 76, 533
+  size: 128, 65
+  orig: 128, 65
+  offset: 0, 0
+  index: -1
+huaban1
+  rotate: true
+  xy: 2, 505
+  size: 93, 72
+  orig: 93, 72
+  offset: 0, 0
+  index: -1
+img_1205effect_00000
+  rotate: false
+  xy: 273, 604
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00001
+  rotate: false
+  xy: 2, 600
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00002
+  rotate: false
+  xy: 515, 604
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00003
+  rotate: false
+  xy: 757, 486
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00004
+  rotate: true
+  xy: 2, 244
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00005
+  rotate: true
+  xy: 2, 2
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00006
+  rotate: true
+  xy: 162, 244
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00007
+  rotate: true
+  xy: 162, 2
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00008
+  rotate: false
+  xy: 322, 444
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00009
+  rotate: false
+  xy: 755, 326
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00010
+  rotate: false
+  xy: 322, 284
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00011
+  rotate: true
+  xy: 322, 42
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00012
+  rotate: true
+  xy: 482, 42
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00013
+  rotate: false
+  xy: 725, 166
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00014
+  rotate: false
+  xy: 642, 6
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_slot1205_glow13
+  rotate: false
+  xy: 884, 36
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+img_slot1205_glow18
+  rotate: false
+  xy: 273, 764
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+img_slot1205_glow19
+  rotate: false
+  xy: 531, 764
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+kai_gai
+  rotate: false
+  xy: 564, 312
+  size: 159, 151
+  orig: 159, 151
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 2, 760
+  size: 269, 260
+  orig: 269, 260
+  offset: 0, 0
+  index: -1
+
+Coffin2.png
+size: 728,802
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img_1205effect_00015
+  rotate: false
+  xy: 2, 642
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00016
+  rotate: false
+  xy: 2, 482
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00017
+  rotate: false
+  xy: 244, 642
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00018
+  rotate: false
+  xy: 2, 322
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00019
+  rotate: false
+  xy: 244, 482
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00020
+  rotate: false
+  xy: 486, 642
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00021
+  rotate: false
+  xy: 2, 162
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00022
+  rotate: false
+  xy: 244, 322
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00023
+  rotate: false
+  xy: 486, 482
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00024
+  rotate: false
+  xy: 2, 2
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00025
+  rotate: false
+  xy: 244, 162
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00026
+  rotate: false
+  xy: 486, 322
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00027
+  rotate: false
+  xy: 244, 2
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00028
+  rotate: false
+  xy: 486, 162
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1
+img_1205effect_00029
+  rotate: false
+  xy: 486, 2
+  size: 240, 158
+  orig: 240, 158
+  offset: 0, 0
+  index: -1

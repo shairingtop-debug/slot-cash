@@ -1,0 +1,41 @@
+
+anim_47icon_5x.png
+size: 761,290
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slot47_ quintuple
+  rotate: false
+  xy: 614, 19
+  size: 145, 58
+  orig: 145, 58
+  offset: 0, 0
+  index: -1
+slot47_5xdiamond
+  rotate: true
+  xy: 614, 79
+  size: 209, 143
+  orig: 209, 143
+  offset: 0, 0
+  index: -1
+slot47_angle1
+  rotate: false
+  xy: 517, 10
+  size: 95, 278
+  orig: 95, 278
+  offset: 0, 0
+  index: -1
+slot47_bg1
+  rotate: true
+  xy: 295, 69
+  size: 219, 220
+  orig: 219, 220
+  offset: 0, 0
+  index: -1
+slot47qiepian_0007_5x
+  rotate: false
+  xy: 2, 2
+  size: 291, 286
+  orig: 291, 286
+  offset: 0, 0
+  index: -1

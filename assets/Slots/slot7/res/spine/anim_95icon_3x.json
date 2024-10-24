@@ -1,0 +1,162 @@
+{
+"skeleton": { "hash": "D5fjyXynipuDTorxUR/q4KPYMDQ", "spine": "2.1.27", "width": 240, "height": 240, "images": "./images/" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "bg", "bone": "root", "color": "8c8c8cff", "attachment": "bg" },
+	{ "name": "bg2", "bone": "root", "attachment": "bg", "blend": "additive" },
+	{ "name": "wild", "bone": "root", "attachment": "wild" },
+	{ "name": "triple", "bone": "root", "attachment": "triple" },
+	{ "name": "$2", "bone": "root", "attachment": "$2" },
+	{ "name": "$", "bone": "root", "attachment": "$" },
+	{ "name": "3", "bone": "root", "color": "8c8c8cff", "attachment": "3" },
+	{ "name": "4", "bone": "root", "attachment": "3", "blend": "additive" },
+	{ "name": "x", "bone": "root", "color": "8c8c8cff", "attachment": "x" },
+	{ "name": "x2", "bone": "root", "attachment": "x", "blend": "additive" },
+	{ "name": "img_slotsHUD_light1", "bone": "root", "color": "ff0014ff", "attachment": "img_slotsHUD_light1", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"$": {
+			"$": { "x": -69.6, "y": 2.06, "width": 28, "height": 34 }
+		},
+		"$2": {
+			"$2": { "x": 67.39, "y": 2.06, "width": 28, "height": 34 }
+		},
+		"3": {
+			"3": { "x": -24.6, "y": 2.56, "width": 76, "height": 79 }
+		},
+		"4": {
+			"3": { "x": -24.6, "y": 2.56, "width": 76, "height": 79 }
+		},
+		"bg": {
+			"bg": { "x": -1.1, "y": 0.06, "width": 191, "height": 146 }
+		},
+		"bg2": {
+			"bg": { "x": -1.1, "y": 0.06, "width": 191, "height": 146 }
+		},
+		"img_slotsHUD_light1": {
+			"img_slotsHUD_light1": { "width": 240, "height": 240 }
+		},
+		"triple": {
+			"triple": { "x": 0.89, "y": 43.06, "width": 109, "height": 32 }
+		},
+		"wild": {
+			"wild": { "x": -1.6, "y": -46.43, "width": 102, "height": 33 }
+		},
+		"x": {
+			"x": { "x": 35.39, "y": 0.56, "width": 52, "height": 57 }
+		},
+		"x2": {
+			"x": { "x": 35.39, "y": 0.56, "width": 52, "height": 57 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"4": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffff00" }
+				]
+			},
+			"bg2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffff00" }
+				]
+			},
+			"img_slotsHUD_light1": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ff001400",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"color": "ff0014ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ff001400",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"color": "ff0014ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ff001400" }
+				]
+			},
+			"x2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

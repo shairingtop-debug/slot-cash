@@ -1,0 +1,20 @@
+
+S7.png
+size: 420,221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7
+  rotate: false
+  xy: 2, 2
+  size: 246, 217
+  orig: 246, 217
+  offset: 0, 0
+  index: -1
+slot169_7red
+  rotate: true
+  xy: 250, 41
+  size: 178, 168
+  orig: 178, 168
+  offset: 0, 0
+  index: -1

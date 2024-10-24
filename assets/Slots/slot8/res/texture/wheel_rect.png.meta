@@ -1,0 +1,74 @@
+{
+  "ver": "1.0.22",
+  "importer": "image",
+  "imported": true,
+  "uuid": "a2741f69-20e9-4d1e-b520-47432ecd7124",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "a2741f69-20e9-4d1e-b520-47432ecd7124@6c48a",
+      "displayName": "wheel_rect",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "a2741f69-20e9-4d1e-b520-47432ecd7124"
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "a2741f69-20e9-4d1e-b520-47432ecd7124@f9941",
+      "displayName": "wheel_rect",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 261,
+        "height": 349,
+        "rawWidth": 261,
+        "rawHeight": 349,
+        "borderTop": 60,
+        "borderBottom": 60,
+        "borderLeft": 60,
+        "borderRight": 60,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "a2741f69-20e9-4d1e-b520-47432ecd7124@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "hasAlpha": true,
+    "type": "sprite-frame",
+    "redirect": "a2741f69-20e9-4d1e-b520-47432ecd7124@f9941"
+  }
+}

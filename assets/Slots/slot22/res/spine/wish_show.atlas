@@ -1,0 +1,104 @@
+
+wish_show.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bf
+  rotate: false
+  xy: 207, 103
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+bg_glow
+  rotate: false
+  xy: 2, 34
+  size: 203, 211
+  orig: 203, 211
+  offset: 0, 0
+  index: -1
+bozi
+  rotate: false
+  xy: 418, 259
+  size: 47, 93
+  orig: 47, 93
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 337, 106
+  size: 101, 125
+  orig: 101, 125
+  offset: 0, 0
+  index: -1
+img_slot1205_glow2
+  rotate: false
+  xy: 260, 347
+  size: 156, 156
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+img_slot1205_glow9
+  rotate: false
+  xy: 2, 247
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+shoubi
+  rotate: false
+  xy: 418, 354
+  size: 59, 149
+  orig: 59, 149
+  offset: 0, 0
+  index: -1
+yanbai
+  rotate: true
+  xy: 479, 454
+  size: 49, 19
+  orig: 49, 19
+  offset: 0, 0
+  index: -1
+yanbi_low
+  rotate: false
+  xy: 207, 233
+  size: 45, 12
+  orig: 45, 12
+  offset: 0, 0
+  index: -1
+yanbi_max
+  rotate: false
+  xy: 286, 87
+  size: 45, 14
+  orig: 45, 14
+  offset: 0, 0
+  index: -1
+yanhei
+  rotate: false
+  xy: 418, 248
+  size: 34, 9
+  orig: 34, 9
+  offset: 0, 0
+  index: -1
+yeti
+  rotate: true
+  xy: 2, 2
+  size: 30, 53
+  orig: 30, 53
+  offset: 0, 0
+  index: -1
+yifu
+  rotate: true
+  xy: 207, 35
+  size: 66, 77
+  orig: 66, 77
+  offset: 0, 0
+  index: -1
+yiling
+  rotate: false
+  xy: 260, 233
+  size: 156, 112
+  orig: 156, 112
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,132 @@
+
+D7.png
+size: 944,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7_med_00
+  rotate: false
+  xy: 0, 808
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0004_7_med
+  rotate: false
+  xy: 0, 606
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_00
+  rotate: false
+  xy: 248, 808
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_02
+  rotate: false
+  xy: 0, 404
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_04
+  rotate: false
+  xy: 248, 606
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_06
+  rotate: false
+  xy: 496, 808
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_08
+  rotate: false
+  xy: 0, 202
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_10
+  rotate: false
+  xy: 0, 0
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_12
+  rotate: false
+  xy: 248, 404
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_14
+  rotate: false
+  xy: 496, 606
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_16
+  rotate: true
+  xy: 744, 762
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_18
+  rotate: false
+  xy: 248, 202
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_20
+  rotate: false
+  xy: 248, 0
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_22
+  rotate: false
+  xy: 496, 404
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_24
+  rotate: true
+  xy: 744, 514
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_26
+  rotate: false
+  xy: 496, 202
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_28
+  rotate: false
+  xy: 496, 0
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1
+slot_1205_icon_0008_9_30
+  rotate: true
+  xy: 744, 266
+  size: 246, 200
+  orig: 246, 200
+  offset: 0, 0
+  index: -1

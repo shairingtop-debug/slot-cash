@@ -1,0 +1,167 @@
+
+Bonus.png
+size: 1704,342
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B
+  rotate: false
+  xy: 293, 2
+  size: 55, 70
+  orig: 55, 70
+  offset: 0, 0
+  index: -1
+N
+  rotate: false
+  xy: 235, 19
+  size: 56, 79
+  orig: 56, 79
+  offset: 0, 0
+  index: -1
+O
+  rotate: false
+  xy: 293, 74
+  size: 58, 73
+  orig: 58, 73
+  offset: 0, 0
+  index: -1
+S
+  rotate: true
+  xy: 2, 10
+  size: 88, 98
+  orig: 88, 98
+  offset: 0, 0
+  index: -1
+U
+  rotate: false
+  xy: 102, 8
+  size: 66, 90
+  orig: 66, 90
+  offset: 0, 0
+  index: -1
+bonus_00000
+  rotate: true
+  xy: 416, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00001
+  rotate: false
+  xy: 416, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00002
+  rotate: true
+  xy: 572, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00003
+  rotate: false
+  xy: 600, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00004
+  rotate: true
+  xy: 728, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00005
+  rotate: false
+  xy: 784, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00006
+  rotate: true
+  xy: 884, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00007
+  rotate: false
+  xy: 968, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00008
+  rotate: true
+  xy: 1040, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00009
+  rotate: false
+  xy: 1152, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00010
+  rotate: true
+  xy: 1196, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00011
+  rotate: false
+  xy: 1336, 2
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00012
+  rotate: false
+  xy: 1520, 186
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00013
+  rotate: true
+  xy: 1352, 158
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+bonus_00014
+  rotate: false
+  xy: 1520, 30
+  size: 182, 154
+  orig: 182, 154
+  offset: 0, 0
+  index: -1
+img_slotsHUD_light1
+  rotate: false
+  xy: 2, 100
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+zhuanpan
+  rotate: true
+  xy: 244, 149
+  size: 191, 170
+  orig: 191, 170
+  offset: 0, 0
+  index: -1
+zhuanzhou
+  rotate: true
+  xy: 170, 25
+  size: 73, 63
+  orig: 73, 63
+  offset: 0, 0
+  index: -1

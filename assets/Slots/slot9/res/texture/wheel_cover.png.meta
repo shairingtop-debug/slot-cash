@@ -1,0 +1,74 @@
+{
+  "ver": "1.0.22",
+  "importer": "image",
+  "imported": true,
+  "uuid": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87@6c48a",
+      "displayName": "wheel_cover",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87"
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87@f9941",
+      "displayName": "wheel_cover",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 115,
+        "height": 32,
+        "rawWidth": 115,
+        "rawHeight": 32,
+        "borderTop": 13,
+        "borderBottom": 6,
+        "borderLeft": 39,
+        "borderRight": 7,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "hasAlpha": true,
+    "type": "sprite-frame",
+    "redirect": "f8b33cda-39a3-4078-a3ec-3e3b7266ee87@f9941"
+  }
+}

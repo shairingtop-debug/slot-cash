@@ -1,0 +1,62 @@
+
+2x.png
+size: 461,277
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: false
+  xy: 208, 2
+  size: 117, 106
+  orig: 117, 106
+  offset: 0, 0
+  index: -1
+2_1
+  rotate: true
+  xy: 172, 110
+  size: 165, 157
+  orig: 165, 157
+  offset: 0, 0
+  index: -1
+DI
+  rotate: true
+  xy: 2, 73
+  size: 202, 168
+  orig: 202, 168
+  offset: 0, 0
+  index: -1
+DOUBLE
+  rotate: false
+  xy: 84, 36
+  size: 122, 35
+  orig: 122, 35
+  offset: 0, 0
+  index: -1
+WILD
+  rotate: false
+  xy: 84, 7
+  size: 82, 27
+  orig: 82, 27
+  offset: 0, 0
+  index: -1
+X
+  rotate: false
+  xy: 2, 5
+  size: 80, 66
+  orig: 80, 66
+  offset: 0, 0
+  index: -1
+X_1
+  rotate: false
+  xy: 331, 28
+  size: 128, 117
+  orig: 128, 117
+  offset: 0, 0
+  index: -1
+glow031
+  rotate: false
+  xy: 331, 147
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

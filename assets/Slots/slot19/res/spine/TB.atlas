@@ -1,0 +1,20 @@
+
+TB.png
+size: 423,221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7
+  rotate: false
+  xy: 2, 2
+  size: 249, 217
+  orig: 249, 217
+  offset: 0, 0
+  index: -1
+slot169_7red
+  rotate: true
+  xy: 253, 41
+  size: 178, 168
+  orig: 178, 168
+  offset: 0, 0
+  index: -1

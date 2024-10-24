@@ -1,0 +1,31 @@
+info face="font_slot1163_04" size=32 bold=0 italic=0 charset="" unicode=0 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=2,2
+common lineHeight=80 base=26 scaleW=1024 scaleH=512 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="font_slot1163_04.png"
+chars count=33
+char id=48 x=419 y=314 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="0"
+char id=49 x=213 y=325 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="1"
+char id=50 x=349 y=0 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="2"
+char id=51 x=317 y=157 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="3"
+char id=52 x=452 y=0 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="4"
+char id=53 x=523 y=157 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="5"
+char id=54 x=522 y=314 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="6"
+char id=55 x=420 y=157 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="7"
+char id=56 x=316 y=325 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="8"
+char id=57 x=246 y=0 width=101 height=155 xoffset=18 yoffset=-72 xadvance=101 page=0 chnl=0 letter="9"
+char id=36 x=140 y=0 width=104 height=171 xoffset=17 yoffset=-80 xadvance=104 page=0 chnl=0 letter="$"
+char id=44 x=129 y=173 width=48 height=76 xoffset=20 yoffset=19 xadvance=48 page=0 chnl=0 letter=","
+char id=46 x=0 y=438 width=50 height=62 xoffset=44 yoffset=18 xadvance=50 page=0 chnl=0 letter="."
+char id=75 x=0 y=286 width=105 height=150 xoffset=16 yoffset=-70 xadvance=105 page=0 chnl=0 letter="K"
+char id=107 x=626 y=154 width=97 height=150 xoffset=20 yoffset=-70 xadvance=97 page=0 chnl=0 letter="k"
+char id=77 x=0 y=134 width=127 height=150 xoffset=5 yoffset=-70 xadvance=127 page=0 chnl=0 letter="M"
+char id=109 x=0 y=0 width=138 height=132 xoffset=0 yoffset=-52 xadvance=138 page=0 chnl=0 letter="m"
+char id=66 x=213 y=173 width=102 height=150 xoffset=18 yoffset=-70 xadvance=102 page=0 chnl=0 letter="B"
+char id=98 x=555 y=0 width=98 height=152 xoffset=20 yoffset=-70 xadvance=98 page=0 chnl=0 letter="b"
+char id=84 x=655 y=0 width=97 height=150 xoffset=20 yoffset=-70 xadvance=97 page=0 chnl=0 letter="T"
+char id=116 x=724 y=306 width=74 height=142 xoffset=32 yoffset=-62 xadvance=74 page=0 chnl=0 letter="t"
+char id=88 x=107 y=286 width=104 height=150 xoffset=17 yoffset=-70 xadvance=104 page=0 chnl=0 letter="X"
+char id=120 x=625 y=314 width=97 height=130 xoffset=20 yoffset=-50 xadvance=97 page=0 chnl=0 letter="x"
+char id=32 x=0 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=1 page=0 chnl=0 letter=" "
+char id=9 x=0 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=1 page=0 chnl=0 letter="	"
+
+kernings count=0

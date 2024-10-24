@@ -1,0 +1,26 @@
+var pathStr=localStorage.getItem("HotUpdateSearchPaths");
+if(pathStr){
+    var path=JSON.parse(pathStr);
+    jsb.fileUtils.setSearchPaths(path);
+    var fileList = [];
+    var storagePath = "";
+    var tempPath = storagePath + "_temp/";
+    var baseOffset = tempPath.length;
+
+    if (jsb.fileUtils.isDirectoryExist(tempPath) && !jsb.fileUtils.isFileExist(tempPath + 'project.manifest.temp')) {
+        jsb.fileUtils.listFilesRecursively(tempPath, fileList);
+        fileList.forEach(srcPath => {
+            var relativePath = srcPath.substr(baseOffset);
+            var dstPath = storagePath + relativePath;
+            if (srcPath[srcPath.length - 1] === "/") {
+                jsb.fileUtils.createDirectory(dstPath)
+            } else {A
+                if (jsb.fileUtils.isFileExist(dstPath)) {
+                    jsb.fileUtils.removeFile(dstPath);
+                }
+                jsb.fileUtils.renameFile(srcPath, dstPath);
+            }
+        })
+        jsb.fileUtils.removeDirectory(tempPath);
+    }
+}

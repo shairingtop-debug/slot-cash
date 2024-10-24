@@ -1,0 +1,14 @@
+{
+  "splash-setting": {
+    "url": "/Users/zack/Github/SlotsDdx/slots-client-cash/assets/Main/res/login/texture/logo.png",
+    "displayRatio": 0.5,
+    "totalTime": 3000,
+    "clearColor": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "displayWatermark": false
+  }
+}

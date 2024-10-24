@@ -1,0 +1,41 @@
+
+anim_slot1205_bf01.png
+size: 148,41
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+by
+  rotate: false
+  xy: 121, 29
+  size: 25, 10
+  orig: 25, 10
+  offset: 0, 0
+  index: -1
+cb
+  rotate: false
+  xy: 84, 5
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+st
+  rotate: true
+  xy: 2, 2
+  size: 37, 80
+  orig: 37, 80
+  offset: 0, 0
+  index: -1
+t_y
+  rotate: true
+  xy: 121, 8
+  size: 8, 23
+  orig: 8, 23
+  offset: 0, 0
+  index: -1
+t_z
+  rotate: true
+  xy: 121, 18
+  size: 9, 24
+  orig: 9, 24
+  offset: 0, 0
+  index: -1

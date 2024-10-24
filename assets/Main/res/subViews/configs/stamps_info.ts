@@ -1,0 +1,682 @@
+interface STAMPS_INFO_TYPE{
+	"id": number,
+	"name": string,
+	"color": string,
+	"album": number,
+	"info": string
+}
+
+export const STAMPS_INFO_CONFIGS: { [id: string]: STAMPS_INFO_TYPE} = {
+	"stamp1000": {
+		"id": 1000,
+		"name": "LUCKY TIME",
+		"color": "white",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1001": {
+		"id": 1001,
+		"name": "DIFFERENT DICE",
+		"color": "white",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1002": {
+		"id": 1002,
+		"name": "SHIMMER DICE",
+		"color": "white",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1003": {
+		"id": 1003,
+		"name": "LUCKY NUMBER",
+		"color": "blue",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1004": {
+		"id": 1004,
+		"name": "SLOT SEVEN",
+		"color": "blue",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1005": {
+		"id": 1005,
+		"name": "RED DICE",
+		"color": "blue",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1006": {
+		"id": 1006,
+		"name": "METALLIC CLASH",
+		"color": "purple",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1007": {
+		"id": 1007,
+		"name": "LUCKY POINT",
+		"color": "purple",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1008": {
+		"id": 1008,
+		"name": "GOLDEN LIGHT",
+		"color": "purple",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1009": {
+		"id": 1009,
+		"name": "ROYAL DICE",
+		"color": "gold",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1010": {
+		"id": 1010,
+		"name": "GOLD DICE",
+		"color": "gold",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1011": {
+		"id": 1011,
+		"name": "LUCKY DICE",
+		"color": "gold",
+		"album": 1,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1012": {
+		"id": 1012,
+		"name": "SPADE",
+		"color": "white",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1013": {
+		"id": 1013,
+		"name": "HEARTS",
+		"color": "white",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1014": {
+		"id": 1014,
+		"name": "CLUB",
+		"color": "white",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1015": {
+		"id": 1015,
+		"name": "DIAMOND",
+		"color": "blue",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1016": {
+		"id": 1016,
+		"name": "MEGA WHEEL",
+		"color": "blue",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1017": {
+		"id": 1017,
+		"name": "LUCKY HEARTS",
+		"color": "blue",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1018": {
+		"id": 1018,
+		"name": "POKER CHIPS",
+		"color": "purple",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1019": {
+		"id": 1019,
+		"name": "LUCKY ROULETTE ",
+		"color": "purple",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1020": {
+		"id": 1020,
+		"name": "PAIR A",
+		"color": "purple",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1021": {
+		"id": 1021,
+		"name": "SPIKE DUEL",
+		"color": "gold",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1022": {
+		"id": 1022,
+		"name": "SPADE CHIPS",
+		"color": "gold",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1023": {
+		"id": 1023,
+		"name": "HEARTS A",
+		"color": "gold",
+		"album": 2,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1024": {
+		"id": 1024,
+		"name": "TIGER",
+		"color": "white",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1025": {
+		"id": 1025,
+		"name": "EAGLE",
+		"color": "white",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1026": {
+		"id": 1026,
+		"name": "DEER",
+		"color": "white",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1027": {
+		"id": 1027,
+		"name": "LYNX",
+		"color": "blue",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1028": {
+		"id": 1028,
+		"name": "YAK",
+		"color": "blue",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1029": {
+		"id": 1029,
+		"name": "LION",
+		"color": "blue",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1030": {
+		"id": 1030,
+		"name": "BLACK PANTHER",
+		"color": "purple",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1031": {
+		"id": 1031,
+		"name": "WOLF",
+		"color": "purple",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1032": {
+		"id": 1032,
+		"name": "GIRAFFE",
+		"color": "purple",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1033": {
+		"id": 1033,
+		"name": "BEAR",
+		"color": "gold",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1034": {
+		"id": 1034,
+		"name": "MAMMOTH",
+		"color": "gold",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1035": {
+		"id": 1035,
+		"name": "RHINO",
+		"color": "gold",
+		"album": 3,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1036": {
+		"id": 1036,
+		"name": "SKULL FLAG",
+		"color": "white",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1037": {
+		"id": 1037,
+		"name": "PIRATE CAPTAIN",
+		"color": "white",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1038": {
+		"id": 1038,
+		"name": "OIL LAMP",
+		"color": "white",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1039": {
+		"id": 1039,
+		"name": "TELESCOPE",
+		"color": "blue",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1040": {
+		"id": 1040,
+		"name": "CANNON",
+		"color": "blue",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1041": {
+		"id": 1041,
+		"name": "TREASURE CHEST",
+		"color": "blue",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1042": {
+		"id": 1042,
+		"name": "PIRATE HAT",
+		"color": "purple",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1043": {
+		"id": 1043,
+		"name": "MUSKET",
+		"color": "purple",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1044": {
+		"id": 1044,
+		"name": "STERN RUDDER",
+		"color": "purple",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1045": {
+		"id": 1045,
+		"name": "COMPASS",
+		"color": "gold",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1046": {
+		"id": 1046,
+		"name": "NAUTICAL CHART",
+		"color": "gold",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1047": {
+		"id": 1047,
+		"name": "RUM",
+		"color": "gold",
+		"album": 4,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1048": {
+		"id": 1048,
+		"name": "SAND HAMMER",
+		"color": "white",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1049": {
+		"id": 1049,
+		"name": "GUITAR",
+		"color": "white",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1050": {
+		"id": 1050,
+		"name": "HARP",
+		"color": "white",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1051": {
+		"id": 1051,
+		"name": "SAX",
+		"color": "blue",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1052": {
+		"id": 1052,
+		"name": "AKIRA",
+		"color": "blue",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1053": {
+		"id": 1053,
+		"name": "DRUM",
+		"color": "blue",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1054": {
+		"id": 1054,
+		"name": "AFRICAN DRUM",
+		"color": "purple",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1055": {
+		"id": 1055,
+		"name": "PHONOGRAPH",
+		"color": "purple",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1056": {
+		"id": 1056,
+		"name": "BELL",
+		"color": "purple",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1057": {
+		"id": 1057,
+		"name": "ACCORDION",
+		"color": "gold",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1058": {
+		"id": 1058,
+		"name": "SPEAKER",
+		"color": "gold",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1059": {
+		"id": 1059,
+		"name": "HORN",
+		"color": "gold",
+		"album": 5,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1060": {
+		"id": 1060,
+		"name": "CAKE",
+		"color": "white",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1061": {
+		"id": 1061,
+		"name": "TURKEY",
+		"color": "white",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1062": {
+		"id": 1062,
+		"name": "SANDWICH",
+		"color": "white",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1063": {
+		"id": 1063,
+		"name": "HAMBURGER",
+		"color": "blue",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1064": {
+		"id": 1064,
+		"name": "JAM",
+		"color": "blue",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1065": {
+		"id": 1065,
+		"name": "STEAK",
+		"color": "blue",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1066": {
+		"id": 1066,
+		"name": "HOT DOG",
+		"color": "purple",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1067": {
+		"id": 1067,
+		"name": "SPAGHETTI",
+		"color": "purple",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1068": {
+		"id": 1068,
+		"name": "PIZZA",
+		"color": "purple",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1069": {
+		"id": 1069,
+		"name": "JUICE",
+		"color": "gold",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1070": {
+		"id": 1070,
+		"name": "POPCORN",
+		"color": "gold",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1071": {
+		"id": 1071,
+		"name": "FRIES",
+		"color": "gold",
+		"album": 6,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1072": {
+		"id": 1072,
+		"name": "ORANGE",
+		"color": "white",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1073": {
+		"id": 1073,
+		"name": "RASPBERRY",
+		"color": "white",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1074": {
+		"id": 1074,
+		"name": "PEAR",
+		"color": "white",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1075": {
+		"id": 1075,
+		"name": "GRAPE",
+		"color": "blue",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1076": {
+		"id": 1076,
+		"name": "RED DELICIOUS",
+		"color": "blue",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1077": {
+		"id": 1077,
+		"name": "CHERRY",
+		"color": "blue",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1078": {
+		"id": 1078,
+		"name": "LEMON",
+		"color": "purple",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1079": {
+		"id": 1079,
+		"name": "STRAWBERRY",
+		"color": "purple",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1080": {
+		"id": 1080,
+		"name": "WATERMELON",
+		"color": "purple",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1081": {
+		"id": 1081,
+		"name": "PINEAPPLE",
+		"color": "gold",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1082": {
+		"id": 1082,
+		"name": "APPLE",
+		"color": "gold",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1083": {
+		"id": 1083,
+		"name": "KIWI",
+		"color": "gold",
+		"album": 7,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1084": {
+		"id": 1084,
+		"name": "REVOLVER",
+		"color": "white",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1085": {
+		"id": 1085,
+		"name": "COWBOY HAT",
+		"color": "white",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1086": {
+		"id": 1086,
+		"name": "FACE TOWEL",
+		"color": "white",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1087": {
+		"id": 1087,
+		"name": "COWBOY BOOTS",
+		"color": "blue",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1088": {
+		"id": 1088,
+		"name": "HORSESHOE",
+		"color": "blue",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1089": {
+		"id": 1089,
+		"name": "SNIPER RIFLE",
+		"color": "blue",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1090": {
+		"id": 1090,
+		"name": "BAG FULL OF MONEY",
+		"color": "purple",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1091": {
+		"id": 1091,
+		"name": "SHERIFF BADGE",
+		"color": "purple",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1092": {
+		"id": 1092,
+		"name": "ROPE",
+		"color": "purple",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1093": {
+		"id": 1093,
+		"name": "WHISKY",
+		"color": "gold",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1094": {
+		"id": 1094,
+		"name": "HORSE",
+		"color": "gold",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	},
+	"stamp1095": {
+		"id": 1095,
+		"name": "TNT",
+		"color": "gold",
+		"album": 8,
+		"info": "RECEIVE THIS STAMP BY:PLAYING ANY GAME;MAKING ANY PURCHASE;REACHING SPECIAL LEVEL UPS;EXCHANGING WILD STAMPS."
+	}
+};

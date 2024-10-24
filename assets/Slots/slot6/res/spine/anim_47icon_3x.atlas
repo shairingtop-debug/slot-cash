@@ -1,0 +1,41 @@
+
+anim_47icon_3x.png
+size: 411,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slot47_3x triple
+  rotate: true
+  xy: 369, 126
+  size: 104, 40
+  orig: 104, 40
+  offset: 0, 0
+  index: -1
+slot47_3xbg1
+  rotate: false
+  xy: 2, 2
+  size: 219, 220
+  orig: 219, 220
+  offset: 0, 0
+  index: -1
+slot47_3xdiamond
+  rotate: true
+  xy: 223, 15
+  size: 207, 144
+  orig: 207, 144
+  offset: 0, 0
+  index: -1
+slot47_angle1
+  rotate: false
+  xy: 295, 232
+  size: 95, 278
+  orig: 95, 278
+  offset: 0, 0
+  index: -1
+slot47qiepian_0006_3x
+  rotate: false
+  xy: 2, 224
+  size: 291, 286
+  orig: 291, 286
+  offset: 0, 0
+  index: -1

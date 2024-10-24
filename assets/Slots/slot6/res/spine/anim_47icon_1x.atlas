@@ -1,0 +1,41 @@
+
+anim_47icon_1x.png
+size: 392,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slot47icon_angle1
+  rotate: false
+  xy: 295, 251
+  size: 95, 279
+  orig: 95, 279
+  offset: 0, 0
+  index: -1
+slot47icon_bg1
+  rotate: false
+  xy: 2, 22
+  size: 219, 220
+  orig: 219, 220
+  offset: 0, 0
+  index: -1
+slot47icon_diamond
+  rotate: true
+  xy: 223, 46
+  size: 196, 148
+  orig: 196, 148
+  offset: 0, 0
+  index: -1
+slot47icon_single
+  rotate: false
+  xy: 223, 2
+  size: 106, 42
+  orig: 106, 42
+  offset: 0, 0
+  index: -1
+slot47qiepian_0005_1x
+  rotate: false
+  xy: 2, 244
+  size: 291, 286
+  orig: 291, 286
+  offset: 0, 0
+  index: -1

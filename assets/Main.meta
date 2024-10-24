@@ -1,0 +1,17 @@
+{
+  "ver": "1.1.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "74e303be-7bb6-4569-ad63-d3c1a6bbeba0",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "compressionType": {},
+    "isRemoteBundle": {
+      "android": true
+    },
+    "priority": 3,
+    "bundleName": "Hall",
+    "isBundle": true
+  }
+}

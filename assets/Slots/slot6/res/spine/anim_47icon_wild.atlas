@@ -1,0 +1,41 @@
+
+anim_47icon_wild.png
+size: 760,317
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slot47_wild wild
+  rotate: false
+  xy: 385, 2
+  size: 212, 80
+  orig: 212, 80
+  offset: 0, 0
+  index: -1
+slot47_wild youlose
+  rotate: false
+  xy: 617, 121
+  size: 141, 194
+  orig: 141, 194
+  offset: 0, 0
+  index: -1
+slot47_wildangle1
+  rotate: false
+  xy: 290, 27
+  size: 93, 288
+  orig: 93, 288
+  offset: 0, 0
+  index: -1
+slot47_wildbg1
+  rotate: true
+  xy: 385, 84
+  size: 231, 230
+  orig: 231, 230
+  offset: 0, 0
+  index: -1
+slot47qiepian_0008_wild
+  rotate: true
+  xy: 2, 24
+  size: 291, 286
+  orig: 291, 286
+  offset: 0, 0
+  index: -1
